@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "chatbot",
+  "description": "chatbot",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}
